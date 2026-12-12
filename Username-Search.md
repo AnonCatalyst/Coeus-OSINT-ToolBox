@@ -14,7 +14,7 @@ Below is a list of username search links along with a brief description of their
 3. **[instantusername.com](https://instantusername.com/#/)**  
    - Allows users to search for available usernames.
 
-4. **[usersearch.org](https://usersearch.org/)**  
+4. **[UserSearch.com](https://usersearch.com/)**  
    - Provides username search functionality.
 
 5. **[user-searcher.com](https://www.user-searcher.com/)**  
