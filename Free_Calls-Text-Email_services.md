@@ -50,3 +50,4 @@
 43. **ReceiveFreeSMS** https://receivefreesms.net/ - Platform for receiving SMS messages online.
 44. **OnlineSIM** https://onlinesim.io/ - Provides temporary phone numbers for receiving SMS messages.
 45. **OnlineSMSBox** https://onlinesmsbox.com/ -
+46. **Receive SMS Live** https://receive-smss.live/sms/us - Free temporary US phone numbers for receiving SMS online, no registration.
