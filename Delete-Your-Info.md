@@ -18,6 +18,7 @@
 5. **Opt-Out of Data Brokers:**
    - Use services like [OptOutPrescreen.com](https://www.optoutprescreen.com/) to stop pre-approved credit card offers and consider data removal services for deeper cleanup.
      - Data Removal Services:
+       - [f*ck_data_brokers](https://databrokers.dev/) — free, MIT-licensed local CLI and MCP tool for drafting, sending, tracking, and following up on removal requests ([source](https://github.com/gary23w/f-ck_data_brokers)); it does not scan broker sites or independently verify deletion.
        - [DeleteMe](https://joindeleteme.com/)
        - [PrivacyDuck](https://privacyduck.com/)
 
